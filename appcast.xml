@@ -1,17 +1,31 @@
-<?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
-  <channel>
-    <title>AppRemover Updates</title>
-    <link>https://github.com/Sidhoo-labs/AppRemover</link>
-    <description>Latest updates for AppRemover</description>
-    <language>en</language>
-    <item>
-      <title>Version 1.2</title>
-      <sparkle:version>3</sparkle:version>
-      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
-      <sparkle:releaseNotesLink>https://github.com/Sidhoo-labs/AppRemover/releases/tag/v1.2</sparkle:releaseNotesLink>
-      <pubDate>Mon, 11 May 2026 03:41:26 +0000</pubDate>
-      <enclosure url="https://github.com/Sidhoo-labs/AppRemover/releases/download/v1.2/AppRemover%20v1.2.dmg" sparkle:edSignature="wXtwtxQWI/1ek6RigdIISHnnDHvn7+eL9MD9QQ0D0yllgi+mXmzlMxzlI4N686ypjHTFg7AwJhggJ8J++gXLDA==" length="6368367" type="application/x-apple-diskimage" />
-    </item>
-  </channel>
+<?xml version="1.0" encoding="utf-8"?>
+<rss
+    version="2.0"
+    xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"
+>
+    <channel>
+        <title>AppRemover Updates</title>
+        <link>https://github.com/sidhoo-in/App-Remover</link>
+        <description>Latest updates for AppRemover</description>
+        <language>en</language>
+
+        <item>
+            <title>AppRemover 1.0</title>
+
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+
+            <sparkle:releaseNotesLink>
+                https://github.com/sidhoo-in/App-Remover/releases/tag/v1.0
+            </sparkle:releaseNotesLink>
+
+            <enclosure
+                url="https://github.com/sidhoo-in/App-Remover/releases/download/v1.0/AppRemover%20v1.0.dmg"
+                sparkle:edSignature="YOUR_GENERATED_SIGNATURE"
+                length="YOUR_DMG_FILE_SIZE"
+                type="application/x-apple-diskimage"
+            />
+        </item>
+
+    </channel>
 </rss>
